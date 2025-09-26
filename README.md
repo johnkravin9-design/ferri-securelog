@@ -14,3 +14,4 @@ Works on **Linux, Termux (Android), Windows, macOS**.
 git clone https://github.com/your-username/ferri-securelog.git
 cd ferri-securelog
 python securelog.py "Hello secure world"
+🚀 Secure Logging feature in progress
